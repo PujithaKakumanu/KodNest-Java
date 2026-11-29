@@ -43,6 +43,23 @@ public class ArrayListDemo {
         al2.add(14);
         al.addAll(al2);
         System.out.println(al);
+
+        // Insert, Update, Remove...
+        //Insert-->add() method
+        al.add(67);
+        al.add(63);
+        System.out.println(al);
+        al.add(6,"priya");
+        
+        // Update-->set() method
+        al.set(2,65);
+        al.set(4,"rani");
+        System.out.println(al);
+
+        // Remove --->remove() method
+        al.remove(6);
+        al.remove(5);
+
     }
 
 }

@@ -3,8 +3,8 @@
 // 1.HashSet is a class implements set interface
 // 2.LinkedHashSet is a class implements set interface
 
-// Hashset: we cann't predict the output order but duplicates are not allowed
-// Hashset
+// HashSet: we cann't predict the output order but duplicates are not allowed
+// LinkedHashSet: Insertion order will be maintained but duplicates are not allowed
 
 
 import java.util.*;
